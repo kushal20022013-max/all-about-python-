@@ -1,0 +1,7 @@
+numbers = [1, 2, 3, 4, 5]
+for items in numbers:# This code defines a for loop that iterates over each element in the list 'numbers'. For each iteration, the variable 'items' takes on the value of the current element in the list. The loop will execute once for each element in the list, allowing you to perform operations on each element.
+   print(items)  # This code prints the current value of 'items' to the console. Since 'items' takes on the value of each element in the 'numbers' list during each iteration of the loop, this will print each number in the list on a new line.
+i = 0
+while i < len(numbers):# This code defines a while loop that will continue to execute as long as the value of 'i' is less than the length of the 'numbers' list. The 'len()' function is used to get the number of elements in the list. Inside the loop, it will print the current element in the 'numbers' list at index 'i' and then increment 'i' by 1. This will result in each number in the list being printed on a new line, similar to the for loop above.
+    print(numbers[i])  # This code prints the current element in the 'numbers' list at index 'i'. Since 'i' starts at 0 and increments by 1 with each iteration of the loop, this will print each number in the list on a new line until it reaches the end of the list.
+    i = i + 1
